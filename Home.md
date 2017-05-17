@@ -4,7 +4,7 @@ DCDARKNET 2017 Badge Development Environment Setup
 You will need a machine with 64 bit CPU (Nothing More then 5 years old)
 
 I have Downloaded adn installed Ubuntu mate 16.04.02
-<brZ />
+<br />
 You can download it here
 <br />
 http://cdimage.ubuntu.com/ubuntu-mate/releases/16.04.2/release/ubuntu-mate-16.04.2-desktop-amd64.iso
