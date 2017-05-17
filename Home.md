@@ -64,26 +64,26 @@ http://gnuarmeclipse.github.io/install/
 So it looks like we need to install things in this order
 <br />
 <br />
-*** 1 Arm Toolchain**
-**<br />**
-*** 2 Windows Build Tools**
-**<br />**
-*** 3 SEGGER j-Link**
-**<br />**
-*** 4 OpenOCD**
-**<br />**
-*** 5 QEMU**
-**<br />**
-*** 6 Java**
-**<br />**
-*** 7 Eclipse & CDT**
-**<br />**
-*** 8 Plug-ins**
-**<br />**
-*** 9 Workspace preferences**
-**<br />**
-*** 10 Eclipse Project Import**
-**<br />**
+* 1 Arm Toolchain
+<br />
+* 2 Windows Build Tools
+<br />
+* 3 SEGGER j-Link
+<br />
+* 4 OpenOCD
+<br />
+* 5 QEMU
+<br />
+* 6 Java
+<br />
+* 7 Eclipse & CDT
+<br />
+* 8 Plug-ins
+<br />
+* 9 Workspace preferences
+<br />
+* 10 Eclipse Project Import
+<br />
 
 ## Step 1: Arm Toolchain ##
 
