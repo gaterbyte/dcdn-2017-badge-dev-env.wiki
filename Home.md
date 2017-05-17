@@ -40,14 +40,15 @@ sudo useradd darknet_agent --create-home --groups sudo
 <br />
 Then we want to sdet the password
 <br />
+
 ```
 sudo passwd darknet_agent 
 
 1Darknet!
 
 1Darknet!
-
 ```
+
 <br />
 Then you will sign out of yourt default user, and sign into the darknet_agent account
 <br />
