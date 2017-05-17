@@ -37,7 +37,7 @@ Open a terminal and type
 sudo useradd darknet_agent --create-home --groups sudo
 ```
 <br />
-Then we want to set the password
+Then we want to set the password, You can set it to whatever you want, but as an example I a using "1Darknet!"
 <br />
 
 ```
@@ -49,7 +49,7 @@ sudo passwd darknet_agent
 ```
 
 <br />
-Then you will sign out of yourt default user, and sign into the darknet_agent account
+Then you will sign out of your default user, and sign into the darknet_agent account
 <br />
 We are going to be using this site to be our guide
 <br />
