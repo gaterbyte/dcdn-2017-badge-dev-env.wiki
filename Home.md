@@ -76,8 +76,11 @@ So it looks like we need to install things in this order
 10. Eclipse Project Import
 
 ## Step 1: Arm Toolchain ##
+
 <br />
+
 ### Step 1.1: Arm Toolchain Setup and Download ###
+
 <br />
 First we will go to this website
 <br />
@@ -112,6 +115,7 @@ wget https://developer.arm.com/-/media/Files/downloads/gnu-rm/6_1-2017q1/gcc-arm
 ```
 
 <br />
+
 ### Step 1.2: toolchain Install###
 
 <br />
@@ -167,9 +171,13 @@ They recommend
 so we are done with the toolchain install!
 <br />
 <br />
+
 ## Step 2 Windows Build Tools ##
+
 <br />
+
 ### this is windows specific ###
+
 <br />
 We are working on linux,so we skip this for now.
 <br />
@@ -178,6 +186,7 @@ We are working on linux,so we skip this for now.
 ## Step 3: SEGGER J-Link ##
 
 <br />
+
 ### Step 3.1: SEGGER J-Link Prep and Download ###
 
 <br />
@@ -206,7 +215,9 @@ Click the Box that accepts their EULA, and click the "Download software" button
 It should save to your Downloads folder
 <br />
 <br />
+
 ### Step 3.1: SEGGER J-Link Install ###
+
 <br />
 Lets navigate to your downlaod folder, In your terminal type
 
@@ -327,8 +338,11 @@ So we are done with the jlink installation
 <br />
 
 ## Step 4: OpenOCD ##
+
 <br />
+
 ### Step 4.1: OpenOCD Setup and Download ###
+
 <br />
 So we go to this link
 <br />
@@ -495,7 +509,9 @@ So on to the next session
 <br />
 
 ## Step 5: Java ###
+
 <br />
+
 ### Step 5.1: Java Verify Installation ###
 
 <br />
@@ -523,7 +539,9 @@ This means you are set and ready to go!
 <br />
 
 ## Step 6: Eclipse ###
+
 <br />
+
 ### Step 6.1: Eclipse Setup and Download ###
 
 <br />
@@ -562,6 +580,7 @@ wget http://eclipse.mirror.rafal.ca/oomph/epp/neon/R2a/eclipse-inst-linux64.tar.
 
 <br />
 <br />
+
 ### Step 6.2: Eclipse Install ###
 
 Traditionally Eclipse does not need an installer, Eclipse is distributed as a plain archive.
@@ -614,9 +633,13 @@ then point it to the path
 after it has finished installing it will start up,
 <br />
 <br />
+
 ## Step 7: Plug-In ##
+
 <br />
+
 ### Step 7.1: Plug-In Install ###
+
 <br />
 Next we need to install the plug-ins.
 <br />
@@ -662,8 +685,11 @@ you will need to restart again
 <br />
 
 ## Step 8: Workspace preferences ##
+
 <br />
+
 ### Step 8.1: Workspace preferences Eclipse Tool Paths Setup ###
+
 Now you need to set the global tools paths
 <br />
 With eclipse open, On the top menu bar
@@ -690,7 +716,9 @@ The "Toolchain folder" field should have this
 <br />
 You can now click "Apply" and "Ok" to close the window
 <br />
+
 ### Step 8.2: Workspace preferences Eclipse Debug setup ###
+
 <br />
 Next you will want to click on the "Run" menu,
 <br />
@@ -728,6 +756,7 @@ Click apply and close...
 <br />
 
 ## Step 9: Eclipse Project Import ##
+
 <br />
 With Eclipse open, click on the "File",
 <br />
