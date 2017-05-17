@@ -37,7 +37,7 @@ Open a terminal and type
 sudo useradd darknet_agent --create-home --groups sudo
 ```
 <br />
-Then we want to sdet the password
+Then we want to set the password
 <br />
 
 ```
