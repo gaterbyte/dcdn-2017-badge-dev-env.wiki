@@ -11,9 +11,8 @@ http://cdimage.ubuntu.com/ubuntu-mate/releases/16.04.2/release/ubuntu-mate-16.04
 <br />
 Download Size: 1.7 GB
 <br />
-
-<br />
 SHA256 Checksum: 39cb4d4069dd79a9104b8c1c5d0d4a5b009779eec55fafeceafcf43c7ebcaba4
+<br />
 <br />
 I am assuming that you have a clean hard drive, and that you have installed Linux before.
 <br />
