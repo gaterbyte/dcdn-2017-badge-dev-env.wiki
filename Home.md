@@ -598,15 +598,24 @@ Traditionally Eclipse does not need an installer, Eclipse is distributed as a pl
 To install Eclipse, simply unpack the archive at a place of your choice and start using it.
 <br />
 >Note 1: on GNU/Linux be sure you manually install the Eclipse;
+<br />
 >DO NOT try to install it via the Synaptics package manager, or similar,
+<br />
 >usually you get an older version and the CDT plug-ins are not included.
 <br />
+<br />
 >Note 2: Contrary to other tools, Eclipse does not need administrative rights,
+<br />
 >does need not be installed in a system location,
+<br />
 >and does not need not be a single instance on a system.
+<br />
 >Actually you are encouraged to install multiple instances of Eclipse,
+<br />
 >possibly one for each project type,
+<br />
 >to avoid mixing plug-ins from different sources in case different project types.
+<br />
 <br />
 So lets install it in the home folder opt, like we did with "gcc-arm-none-eabi-6-2017-q1-update"
 <br />
