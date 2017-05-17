@@ -35,7 +35,6 @@ Open a terminal and type
 
 ```
 sudo useradd darknet_agent --create-home --groups sudo
-
 ```
 <br />
 Then we want to sdet the password
@@ -100,14 +99,12 @@ So open a terminal and type
 <br />
 ```
 cd ~
-
 ```
 <br />
 Then to download the file we need type
 <br />
 ```
 wget https://developer.arm.com/-/media/Files/downloads/gnu-rm/6_1-2017q1/gcc-arm-none-eabi-6-2017-q1-update-linux.tar.bz2
-
 ```
 <br />
 ### Step 1.2: toolchain Install###
@@ -133,7 +130,6 @@ cd ${HOME}/opt
 tar -xjf ~/gcc-arm-none-eabi-6-2017-q1-update-linux.tar.bz2
 
 chmod -R -w ${HOME}/opt/gcc-arm-none-eabi-6-2017-q1-update
-
 ```
 <br />
 if all went well it should now be installed
@@ -142,7 +138,6 @@ Lets check the compiler
 <br />
  ```
 ${HOME}/opt/gcc-arm-none-eabi-6-2017-q1-update/bin/arm-none-eabi-gcc --version
-
 ```
 <br />
 if it comes back with this message you have it installed correctly
@@ -152,8 +147,6 @@ arm-none-eabi-gcc (GNU Tools for ARM Embedded Processors 6-2017-q1-update) 6.3.1
 Copyright (C) 2016 Free Software Foundation, Inc.
 This is free software; see the source for copying conditions.  There is NO
 warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
-
-
 ```
 <br />
 They recommend
@@ -207,14 +200,12 @@ It should save to your Downloads folder
 Lets navigate to your downlaod folder, In your terminal type
 ```
 cd ~/Downloads/
-
 ```
 <br />
 Now lets try to install
 <br />
 ```
  sudo dpkg -i ~/Downloads/JLink_Linux_V614h_x86_64.deb
-
 ```
 <br />
 Now it gives us this feedback
@@ -227,7 +218,6 @@ Removing /opt/SEGGER/JLink ...
 /opt/SEGGER/JLink not found (OK)
 Unpacking jlink (6.14.8) ...
 Setting up jlink (6.14.8) ...
-
 ```
 <br />
 So it looks like it installed
@@ -337,13 +327,11 @@ Now lets open a terminal
 <br />
 ```
 cd ~/Downloads/
-
 ```
 <br />
 So lets download it
 ```
 wget https://github.com/gnuarmeclipse/openocd/releases/download/gae-0.10.0-20161028/gnuarmeclipse-openocd-debian64-0.10.0-201610281609-dev.tgz
-
 ```
 <br />
 Now we will want to make a directory to install openocd,
@@ -353,7 +341,6 @@ open your terminal and type
 sudo mkdir -p /opt/gnuarmeclipse
 
 cd /opt/gnuarmeclipse
-
 ```
 <br />
 <br />
@@ -388,7 +375,6 @@ To check if OpenOCD starts and is recent, use:
 <br />
 ```
 /opt/gnuarmeclipse/openocd/0.10.0-201610281609-dev/bin/openocd --version
-
 ```
 <br />
 And it should return with
@@ -422,7 +408,6 @@ plug your STM32Nucleo into the machine, and open a terminal,
 <br />
 ```
 /opt/gnuarmeclipse/openocd/0.10.0-201610281609-dev/bin/openocd -f board/st_nucleo_f3.cfg
-
 ```
 <br />
 It should put this in the screen, if it's working
@@ -526,7 +511,6 @@ Then you will use wget to download the file
 <br />
 ```
 wget http://eclipse.mirror.rafal.ca/oomph/epp/neon/R2a/eclipse-inst-linux64.tar.gz
-
 ```
 <br />
 <br />
@@ -551,7 +535,6 @@ So lets install it in the home folder opt, like we did with "gcc-arm-none-eabi-6
 <br />
 ```
 cd ~
-
 ```
 <br />
 Then extract it from our downloads to our location
@@ -560,7 +543,6 @@ Then extract it from our downloads to our location
 sudo tar xvf ~/Downloads/eclipse-inst-linux64.tar.gz
 
 cd ~/eclipse-installer/
-
 ```
 <br />
 Now from here you have to open a file browser,
@@ -703,3 +685,5 @@ Then Click the "Next",
 <br />
 "Select root directory" should have a blank field, Click then "Browse" Button,
 <br />
+<br />
+## Last Steps Coming soon ##
