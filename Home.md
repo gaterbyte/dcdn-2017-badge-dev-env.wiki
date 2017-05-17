@@ -98,15 +98,19 @@ File: gcc-arm-none-eabi-6-2017-q1-update-linux.tar.bz2 (95.60 MB)
 <br />
 So open a terminal and type
 <br />
+
 ```
 cd ~
 ```
+
 <br />
 Then to download the file we need type
 <br />
+
 ```
 wget https://developer.arm.com/-/media/Files/downloads/gnu-rm/6_1-2017q1/gcc-arm-none-eabi-6-2017-q1-update-linux.tar.bz2
 ```
+
 <br />
 ### Step 1.2: toolchain Install###
 
@@ -123,6 +127,7 @@ We read
 <br />
 So they recommend installing it in the users home, type this into your terminal
 <br />
+
 ```
 mkdir -p ${HOME}/opt
 
@@ -132,23 +137,28 @@ tar -xjf ~/gcc-arm-none-eabi-6-2017-q1-update-linux.tar.bz2
 
 chmod -R -w ${HOME}/opt/gcc-arm-none-eabi-6-2017-q1-update
 ```
+
 <br />
 if all went well it should now be installed
 <br />
 Lets check the compiler
 <br />
+
  ```
 ${HOME}/opt/gcc-arm-none-eabi-6-2017-q1-update/bin/arm-none-eabi-gcc --version
 ```
+
 <br />
 if it comes back with this message you have it installed correctly
 <br />
+
 ```
 arm-none-eabi-gcc (GNU Tools for ARM Embedded Processors 6-2017-q1-update) 6.3.1 20170215 (release) [ARM/embedded-6-branch revision 245512]
 Copyright (C) 2016 Free Software Foundation, Inc.
 This is free software; see the source for copying conditions.  There is NO
 warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 ```
+
 <br />
 They recommend
 <br />
@@ -199,18 +209,23 @@ It should save to your Downloads folder
 ### Step 3.1: SEGGER J-Link Install ###
 <br />
 Lets navigate to your downlaod folder, In your terminal type
+
 ```
 cd ~/Downloads/
 ```
+
 <br />
 Now lets try to install
 <br />
+
 ```
  sudo dpkg -i ~/Downloads/JLink_Linux_V614h_x86_64.deb
 ```
+
 <br />
 Now it gives us this feedback
 <br />
+
 ```
 Selecting previously unselected package jlink.
 (Reading database ... 250254 files and directories currently installed.)
@@ -220,6 +235,7 @@ Removing /opt/SEGGER/JLink ...
 Unpacking jlink (6.14.8) ...
 Setting up jlink (6.14.8) ...
 ```
+
 <br />
 So it looks like it installed
 <br />
@@ -229,12 +245,15 @@ To test and make sure things installed correctly
 <br />
 open your terminal
 <br />
+
 ```
 /usr/bin/JLinkGDBServer
 ```
+
 <br />
 and it should give you this in the terminal
 <br />
+
 ```
 SEGGER J-Link GDB Server V6.14h Command Line Version
 
@@ -301,6 +320,7 @@ Shutting down...
 Could not connect to J-Link.
 Please check power, connection and settings
 ```
+
 <br />
 So we are done with the jlink installation
 <br />
@@ -326,23 +346,29 @@ https://github.com/gnuarmeclipse/openocd/releases/tag/gae-0.10.0-20161028
 <br />
 Now lets open a terminal
 <br />
+
 ```
 cd ~/Downloads/
 ```
+
 <br />
 So lets download it
+
 ```
 wget https://github.com/gnuarmeclipse/openocd/releases/download/gae-0.10.0-20161028/gnuarmeclipse-openocd-debian64-0.10.0-201610281609-dev.tgz
 ```
+
 <br />
 Now we will want to make a directory to install openocd,
 open your terminal and type
 <br />
+
 ```
 sudo mkdir -p /opt/gnuarmeclipse
 
 cd /opt/gnuarmeclipse
 ```
+
 <br />
 <br />
 
@@ -351,14 +377,17 @@ cd /opt/gnuarmeclipse
 <br />
 Now to install the program,  in your terminal
 <br />
+
 ```
 sudo tar xvf ~/Downloads/gnuarmeclipse-openocd-debian64-0.10.0-201610281609-dev.tgz
 
 ```
+
 <br />
 It will scroll a lot of text on the screen,
 but should end with
 <br />
+
 ```
 openocd/0.10.0-201610281609-dev/scripts/target/zynq_7000.cfg
 openocd/0.10.0-201610281609-dev/scripts/target/к1879xб1я.cfg
@@ -369,23 +398,28 @@ openocd/0.10.0-201610281609-dev/scripts/tools/
 openocd/0.10.0-201610281609-dev/scripts/tools/firmware-recovery.tcl
 openocd/0.10.0-201610281609-dev/scripts/tools/memtest.tcl
 ```
+
 <br />
 it is recommended to use this location, since by default the plug-in searches for the executable in this location.
 <br />
 To check if OpenOCD starts and is recent, use:
 <br />
+
 ```
 /opt/gnuarmeclipse/openocd/0.10.0-201610281609-dev/bin/openocd --version
 ```
+
 <br />
 And it should return with
 <br />
+
 ```
 GNU ARM Eclipse 64-bits Open On-Chip Debugger 0.10.0-dev-00498-gbbfb673 (2016-10-28-17:01)
 Licensed under GNU GPL v2
 For bug reports, read
 	http://openocd.org/doc/doxygen/bugs.html
 ```
+
 <br />
 <br />
 
@@ -396,23 +430,27 @@ On linux you need to make sure that we configure the UDEV and USB access.
 <br />
 We can fix the udev rule by opening the terminal and typing
 <br />
+
 ```
 sudo cp /opt/gnuarmeclipse/openocd/0.10.0-201610281609-dev/contrib/99-openocd.rules /etc/udev/rules.d/
 
 sudo udevadm control --reload-rules
-
 ```
+
 <br />
 On to Testing!!!!
 <br />
 plug your STM32Nucleo into the machine, and open a terminal,
 <br />
+
 ```
 /opt/gnuarmeclipse/openocd/0.10.0-201610281609-dev/bin/openocd -f board/st_nucleo_f3.cfg
 ```
+
 <br />
 It should put this in the screen, if it's working
 <br />
+
 ```
 GNU ARM Eclipse 64-bits Open On-Chip Debugger 0.10.0-dev-00498-gbbfb673 (2016-10-28-17:01)
 Licensed under GNU GPL v2
@@ -431,6 +469,7 @@ Info : using stlink api v2
 Info : Target voltage: 3.241497
 Info : stm32f3x.cpu: hardware has 6 breakpoints, 4 watchpoints
 ```
+
 <br />
 and you will have to hold ctrl+c to stop the running program
 <br />
@@ -464,17 +503,21 @@ http://gnuarmeclipse.github.io/plugins/install/
 <br />
 what java version do you have installed? Type this command in your terminal,
 <br />
+
 ```
 java -version
 ```
+
 <br />
 and it returns
 <br />
+
 ```
 openjdk version "1.8.0_121"
 OpenJDK Runtime Environment (build 1.8.0_121-8u121-b13-0ubuntu1.16.04.2-b13)
 OpenJDK 64-Bit Server VM (build 25.121-b13, mixed mode)
 ```
+
 <br />
 This means you are set and ready to go!
 <br />
@@ -504,15 +547,19 @@ we will step back a version.
 <br />
 Open a terminal, and type
 <br />
+
 ```
 cd ~/Downloads/
 ```
+
 <br />
 Then you will use wget to download the file
 <br />
+
 ```
 wget http://eclipse.mirror.rafal.ca/oomph/epp/neon/R2a/eclipse-inst-linux64.tar.gz
 ```
+
 <br />
 <br />
 ### Step 6.2: Eclipse Install ###
@@ -534,17 +581,21 @@ To install Eclipse, simply unpack the archive at a place of your choice and star
 <br />
 So lets install it in the home folder opt, like we did with "gcc-arm-none-eabi-6-2017-q1-update"
 <br />
+
 ```
 cd ~
 ```
+
 <br />
 Then extract it from our downloads to our location
 <br />
+
 ```
 sudo tar xvf ~/Downloads/eclipse-inst-linux64.tar.gz
 
 cd ~/eclipse-installer/
 ```
+
 <br />
 Now from here you have to open a file browser,
 <br />
@@ -659,15 +710,19 @@ Enter the path of OpenOCD with the argument "-f"
 <br />
 It has this in the field right now
 <br />
+
 ```
 -f "${openocd_path}/${openocd_executable}
 ```
+
 <br />
 We want to paste this in there instead
 <br />
+
 ```
 -f "/opt/gnuarmeclipse/openocd/0.10.0-201610281609-dev/scripts/interface/stlink-v2.cfg" -f "/opt/gnuarmeclipse/openocd/0.10.0-201610281609-dev/scripts/target/stm32f3x.cfg"
 ```
+
 <br />
 Click apply and close...
 <br />
