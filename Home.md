@@ -79,7 +79,7 @@ So it looks like we need to install things in this order
 
 <br />
 
-### Step 1.1: Arm Toolchain Setup and Download ###
+### Step 1.1: Arm Toolchain Setup and Download
 
 <br />
 First we will go to this website
