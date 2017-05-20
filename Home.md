@@ -2,6 +2,7 @@ DCDARKNET 2017 Badge Development Environment Setup
 --------------------------------------------------
 
 You will need a machine with 64 bit CPU (Nothing More then 5 years old)
+And at least 3 Gigs of Ram, You will have Java issues while running eclipse if it's under 2 Gigs.
 
 I have Downloaded adn installed Ubuntu mate 16.04.02
 <br />
