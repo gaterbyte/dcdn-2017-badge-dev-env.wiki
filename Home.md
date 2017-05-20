@@ -462,13 +462,13 @@ sudo udevadm control --reload-rules
 ```
 
 <br />
-On to Testing!!!!
+On to Testing On The Nucleo Board!!!!
 <br />
 plug your STM32Nucleo into the machine, and open a terminal,
 <br />
 
 ```
-/opt/gnuarmeclipse/openocd/0.10.0-201610281609-dev/bin/openocd -f board/st_nucleo_f3.cfg
+sudo /opt/gnuarmeclipse/openocd/0.10.0-201610281609-dev/bin/openocd -f board/st_nucleo_f3.cfg
 ```
 
 <br />
