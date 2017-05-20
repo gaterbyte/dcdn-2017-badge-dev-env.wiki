@@ -769,7 +769,7 @@ We want to paste this in there instead
 <br />
 
 ```
--f "/opt/gnuarmeclipse/openocd/0.10.0-201610281609-dev/scripts/interface/stlink-v2.cfg" -f "/opt/gnuarmeclipse/openocd/0.10.0-201610281609-dev/scripts/target/stm32f3x.cfg"
+-f "$/opt/gnuarmeclipse/openocd/0.10.0-201610281609-dev/scripts/interface/stlink-v2.cfg" -f "$/opt/gnuarmeclipse/openocd/0.10.0-201610281609-dev/scripts/target/stm32f3x.cfg"
 ```
 
 <br />
